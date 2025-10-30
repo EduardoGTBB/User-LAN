@@ -4,9 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>LA-Network</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>LA Network</title>
+  <meta name="description" content="Tarjeta digital de presentación de Luis Argenis López Martínez.">
+  <meta name="keywords" content="tarjeta presentación, lanetworks, laboratorios">
+  <meta name="author" content="Lupware">
 
   <!-- Favicons -->
   <link href="assets/img/logo-head.png" rel="icon">
@@ -27,13 +28,6 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: FolioOne
-  * Template URL: https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/
-  * Updated: Aug 23 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
   <style>
     ul{
       padding: 0;
@@ -48,9 +42,6 @@
 
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
-      <!-- <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-      <img src="assets/img/logo.webp" alt="">
-      <h1 class="sitename">FolioOne</h1> </a> -->
       <div class="header-social-links">
         <a class="logo-head" href="#">
           <img src="assets/img/logo-head.png" alt="">
@@ -70,7 +61,6 @@
         <a href="https://twitter.com/LANETWORKSSMAR1" target="_blank" class="twitter"><i class="bi bi-twitter-x"></i></a>
         <a href="https://www.facebook.com/L-A-Networks-Smart-T-802026873507816/" target="_blank" class="facebook"><i class="bi bi-facebook"></i></a>
         <a href="https://www.instagram.com/lanetworkssmartt/?hl=es-la" target="_blank" class="instagram"><i class="bi bi-instagram"></i></a>
-        <!-- <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a> -->
       </div>
 
     </div>
@@ -83,7 +73,7 @@
       <!-- % Title-Section -->
       <div class="container section-title" data-aos="fade-up">
         <h2>LA Networks</h2>
-        <p>Mediante la creatividad y la innovación, buscamos facilitar el acceso de las PYMES a los beneficios de las TICs. Este es nuestro aporte como profesionales a la sociedad mexicana y la fórmula para construir una empresa sostenible.</p>
+        <p>Desarrollo y validación de métodos fisicoquímicos y biológicos, transferencia de tecnologías y capacitación a personal.</p>
       </div>
       <!-- %/Title-Section -->
     </section>
@@ -96,10 +86,9 @@
         <div class="row align-items-center justify-content-between gy-5 mb-5">
           <div class="col-lg-7" data-aos="fade-right" data-aos-delay="150">
             <div class="intro-content">
-              <!-- <span class="eyebrow">Hello there</span> -->
               <span class="eyebrow">Ingeniero de Soporte Técnico en de TI</span>
               <h2 class="headline">Luis Argenis López Martínez</h2>
-              <p>Experiencia en Redes de datos, especialista en Tecnologías de la Información.</p>
+              <p>Experiencia en redes de datos y especialización en tecnologías de la información.</p>
               <div class="row g-3 justify-content-center">
                 <div class="col-12 col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="120">
                   <div class="fact-pill">
@@ -130,7 +119,6 @@
           <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="250">
             <figure class="profile-figure text-center text-lg-end">
               <img src="assets/img/foto_argenis.jpg" alt="Portrait of Argenis" class="img-fluid profile-photo">
-              <!-- <img src="assets/img/profile/profile-square-11.webp" alt="Portrait of Alex" class="img-fluid profile-photo"> -->
             </figure>
           </div>
         </div>
@@ -161,7 +149,7 @@
                   </div>
                 </div>
               </div>
-              <p>Escaneame</p> 
+              <p>Escan&eacute;ame</p> 
             </div>
           </div>
 
