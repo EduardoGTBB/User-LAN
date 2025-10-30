@@ -127,7 +127,7 @@
 
           <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="250">
             <figure class="profile-figure text-center text-lg-end">
-              <img src="assets/img/andrea_martinez.jpg" alt="Portrait of Alex" class="img-fluid profile-photo">
+              <img src="assets/img/andrea_martinez.jpg" alt="Portrait of Andrea" class="img-fluid profile-photo">
               <!-- <img src="assets/img/profile/profile-square-11.webp" alt="Portrait of Alex" class="img-fluid profile-photo"> -->
             </figure>
           </div>
@@ -155,7 +155,7 @@
               <div class="row">
                 <div class="col-12 pt-3 pb-3" data-aos="fade-up" data-aos-delay="300">
                   <div class="img-fluid">
-                    <img src="./assets/img/qr-Andrea.png" alt="QR-Andrea">
+                    <img src="assets/img/qr-Andrea.png" alt="QR-Andrea">
                   </div>
                 </div>
               </div>

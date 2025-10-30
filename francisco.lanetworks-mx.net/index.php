@@ -83,7 +83,7 @@
       <!-- % Title-Section -->
       <div class="container section-title" data-aos="fade-up">
         <h2>LA Networks</h2>
-        <p>Desarrollo y validación de métodos fisicoquímicos y biológicos, transferencia de tecnologías y capacitación a personal.</p>
+        <p>Nuestra meta es encontrar formas innovadoras de llevar los beneficios de la tecnología (TI y Telecomunicaciones) a las pequeñas y medianas empresas en México, asegurando que esta labor sea tanto un aporte social como un negocio rentable.</p>
       </div>
       <!-- %/Title-Section -->
     </section>
@@ -97,14 +97,14 @@
           <div class="col-lg-7" data-aos="fade-right" data-aos-delay="150">
             <div class="intro-content">
               <!-- <span class="eyebrow">Hello there</span> -->
-              <span class="eyebrow">Director General</span>
-              <h2 class="headline">Luis Mario López Burgos</h2>
+              <span class="eyebrow">Ingeniero de Soporte Técnico en TI</span>
+              <h2 class="headline">Francisco Antonio Corona Sánchez</h2>
               <p>Experiencia en Redes de datos, especialista en Tecnologías de la Información.</p>
               <div class="row g-3 justify-content-center">
                 <div class="col-12 col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="120">
                   <div class="fact-pill">
                     <i class="bi bi-envelope"></i>
-                    <strong>Correo:</strong> <span>luis@lanetworks-mx.net</span>
+                    <strong>Correo:</strong> <span>francisco@lanetworks-mx.net</span>
                   </div>
                 </div>
                 <div class="col-12 col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="200">
@@ -115,12 +115,12 @@
                 </div>
                 <div class="col-12 col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="160" >
                   <div class="fact-pill">
-                    <a href="https://api.whatsapp.com/send?phone=5215569697320&text=¡Hola!%20Quiero%20saber%20más%20de%20iNet." target="_blank"> <i class="bi bi-whatsapp"></i> <strong>Whatsapp</strong></a>
+                    <a href="https://api.whatsapp.com/send?phone=5215585338437&text=%C2%A1Hola!%20Quiero%20saber%20m%C3%A1s%20de%20iNet." target="_blank"> <i class="bi bi-whatsapp"></i> <strong>Whatsapp</strong></a>
                   </div>
                 </div>
                 <div class="col-12 col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="240">
                   <div class="fact-pill">
-                    <i class="bi bi-telephone-fill"></i><strong>Teléfono:</strong><span>55 8717 6813 ext. 100</span>
+                    <i class="bi bi-telephone-fill"></i><strong>Teléfono:</strong><span>55 8717 6813 ext. 106</span>
                   </div>
                 </div>
               </div>
@@ -129,7 +129,7 @@
 
           <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="250">
             <figure class="profile-figure text-center text-lg-end">
-              <img src="assets/img/profile-img.jpg" alt="Portrait of Alex" class="img-fluid profile-photo">
+              <img src="assets/img/foto_francisco.jpg" alt="Portrait of Francisco" class="img-fluid profile-photo">
               <!-- <img src="assets/img/profile/profile-square-11.webp" alt="Portrait of Alex" class="img-fluid profile-photo"> -->
             </figure>
           </div>
@@ -143,7 +143,7 @@
     <section id="contact" class="contact section">
       <!-- % Section-Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Luis Mario López Burgos</h2>
+        <h2>Francisco Antonio Corona Sánchez</h2>
         <p>Soluciones integrales para la creación de un ambiente más seguro.</p>
       </div>
       <!-- % /End-Section-Title -->
@@ -157,7 +157,7 @@
               <div class="row">
                 <div class="col-12 pt-3 pb-3" data-aos="fade-up" data-aos-delay="300">
                   <div class="img-fluid">
-                    <img src="assets/img/qr-Luis.png" alt="QR-Luis">
+                    <img src="assets/img/qr-Francisco.png" alt="QR-Francisco">
                   </div>
                 </div>
               </div>
