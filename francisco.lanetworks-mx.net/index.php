@@ -109,7 +109,7 @@
                 </div>
                 <div class="col-12 col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="240">
                   <div class="fact-pill">
-                    <i class="bi bi-telephone-fill"></i><strong>Teléfono:</strong><span>55 8717 6813 ext. 106</span>
+                    <i class="bi bi-telephone-fill"></i><strong>Teléfono:</strong><span>55 9690 4406 ext. 106</span>
                   </div>
                 </div>
               </div>
